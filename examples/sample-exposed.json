@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "detection_programs": [
+    {
+      "id": "detection-program-1",
+      "criticality": "critical",
+      "mass_modification_alerted": false,
+      "entropy_spikes_monitored": true,
+      "shadow_copy_deletion_alerted": false,
+      "canary_files_deployed": true,
+      "ransom_note_drops_detected": false,
+      "extension_change_tracking": true,
+      "process_lineage_captured": false,
+      "detection_drilled": true
+    },
+    {
+      "id": "detection-program-2",
+      "criticality": "high",
+      "mass_modification_alerted": true,
+      "entropy_spikes_monitored": false,
+      "shadow_copy_deletion_alerted": true,
+      "canary_files_deployed": false,
+      "ransom_note_drops_detected": true,
+      "extension_change_tracking": false,
+      "process_lineage_captured": true,
+      "detection_drilled": false
+    },
+    {
+      "id": "detection-program-3",
+      "criticality": "medium",
+      "mass_modification_alerted": false,
+      "entropy_spikes_monitored": true,
+      "shadow_copy_deletion_alerted": false,
+      "canary_files_deployed": true,
+      "ransom_note_drops_detected": false,
+      "extension_change_tracking": true,
+      "process_lineage_captured": false,
+      "detection_drilled": true
+    }
+  ]
+}

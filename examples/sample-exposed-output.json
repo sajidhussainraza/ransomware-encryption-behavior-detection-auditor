@@ -1,0 +1,125 @@
+{
+  "tool": "ransomware-encryption-behavior-detection-auditor",
+  "version": "1.0.0",
+  "title": "Ransomware Encryption Behavior Detection Auditor",
+  "organization": "Example Organization",
+  "score": 48.5,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "detection-program-1",
+      "score": 46.0,
+      "label": "critical"
+    },
+    {
+      "id": "detection-program-2",
+      "score": 54.0,
+      "label": "high"
+    },
+    {
+      "id": "detection-program-3",
+      "score": 46.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "detection-program-1",
+      "id": "mass_modification_alerted",
+      "title": "Mass file modification not alerted",
+      "detail": "Bulk renames and writes are the clearest encryption signal.",
+      "fix": "Alert on per-process mass file modification."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-2",
+      "id": "entropy_spikes_monitored",
+      "title": "Entropy spikes not monitored",
+      "detail": "Encrypted files show sudden high entropy.",
+      "fix": "Monitor file entropy change on shares."
+    },
+    {
+      "severity": "critical",
+      "subject": "detection-program-3",
+      "id": "mass_modification_alerted",
+      "title": "Mass file modification not alerted",
+      "detail": "Bulk renames and writes are the clearest encryption signal.",
+      "fix": "Alert on per-process mass file modification."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-1",
+      "id": "ransom_note_drops_detected",
+      "title": "Ransom-note drops not detected",
+      "detail": "Note files in many folders confirm encryption.",
+      "fix": "Detect ransom-note filenames and content patterns."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-1",
+      "id": "shadow_copy_deletion_alerted",
+      "title": "Shadow-copy deletion not alerted",
+      "detail": "Recovery inhibition precedes or follows encryption.",
+      "fix": "Alert on vssadmin, bcdedit and snapshot deletion."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-2",
+      "id": "canary_files_deployed",
+      "title": "No canary files deployed",
+      "detail": "Without canaries, detection waits for real damage.",
+      "fix": "Deploy monitored canary files on shares."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-3",
+      "id": "ransom_note_drops_detected",
+      "title": "Ransom-note drops not detected",
+      "detail": "Note files in many folders confirm encryption.",
+      "fix": "Detect ransom-note filenames and content patterns."
+    },
+    {
+      "severity": "high",
+      "subject": "detection-program-3",
+      "id": "shadow_copy_deletion_alerted",
+      "title": "Shadow-copy deletion not alerted",
+      "detail": "Recovery inhibition precedes or follows encryption.",
+      "fix": "Alert on vssadmin, bcdedit and snapshot deletion."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-1",
+      "id": "process_lineage_captured",
+      "title": "Encryptor lineage not captured",
+      "detail": "Unknown parent process slows containment.",
+      "fix": "Capture process lineage for file-modification alerts."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-2",
+      "id": "extension_change_tracking",
+      "title": "Extension changes not tracked",
+      "detail": "New extensions spread before anyone notices.",
+      "fix": "Track sudden file-extension changes per host."
+    },
+    {
+      "severity": "medium",
+      "subject": "detection-program-3",
+      "id": "process_lineage_captured",
+      "title": "Encryptor lineage not captured",
+      "detail": "Unknown parent process slows containment.",
+      "fix": "Capture process lineage for file-modification alerts."
+    },
+    {
+      "severity": "low",
+      "subject": "detection-program-2",
+      "id": "detection_drilled",
+      "title": "Encryption detection never drilled",
+      "detail": "Untested rules fail during the real event.",
+      "fix": "Drill with safe simulated encryption markers."
+    }
+  ]
+}

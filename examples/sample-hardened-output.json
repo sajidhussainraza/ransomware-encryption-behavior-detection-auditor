@@ -1,0 +1,28 @@
+{
+  "tool": "ransomware-encryption-behavior-detection-auditor",
+  "version": "1.0.0",
+  "title": "Ransomware Encryption Behavior Detection Auditor",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "detection-program-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "detection-program-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "detection-program-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}

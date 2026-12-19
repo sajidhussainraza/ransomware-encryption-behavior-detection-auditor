@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,detection-program-1,entropy_spikes_monitored,Entropy spikes not monitored,Encrypted files show sudden high entropy.,Monitor file entropy change on shares.,0.0,F,CRITICAL
+critical,detection-program-1,mass_modification_alerted,Mass file modification not alerted,Bulk renames and writes are the clearest encryption signal.,Alert on per-process mass file modification.,0.0,F,CRITICAL
+critical,detection-program-2,entropy_spikes_monitored,Entropy spikes not monitored,Encrypted files show sudden high entropy.,Monitor file entropy change on shares.,0.0,F,CRITICAL
+critical,detection-program-2,mass_modification_alerted,Mass file modification not alerted,Bulk renames and writes are the clearest encryption signal.,Alert on per-process mass file modification.,0.0,F,CRITICAL
+critical,detection-program-3,entropy_spikes_monitored,Entropy spikes not monitored,Encrypted files show sudden high entropy.,Monitor file entropy change on shares.,0.0,F,CRITICAL
+critical,detection-program-3,mass_modification_alerted,Mass file modification not alerted,Bulk renames and writes are the clearest encryption signal.,Alert on per-process mass file modification.,0.0,F,CRITICAL
+high,detection-program-1,canary_files_deployed,No canary files deployed,"Without canaries, detection waits for real damage.",Deploy monitored canary files on shares.,0.0,F,CRITICAL
+high,detection-program-1,ransom_note_drops_detected,Ransom-note drops not detected,Note files in many folders confirm encryption.,Detect ransom-note filenames and content patterns.,0.0,F,CRITICAL
+high,detection-program-1,shadow_copy_deletion_alerted,Shadow-copy deletion not alerted,Recovery inhibition precedes or follows encryption.,"Alert on vssadmin, bcdedit and snapshot deletion.",0.0,F,CRITICAL
+high,detection-program-2,canary_files_deployed,No canary files deployed,"Without canaries, detection waits for real damage.",Deploy monitored canary files on shares.,0.0,F,CRITICAL
+high,detection-program-2,ransom_note_drops_detected,Ransom-note drops not detected,Note files in many folders confirm encryption.,Detect ransom-note filenames and content patterns.,0.0,F,CRITICAL
+high,detection-program-2,shadow_copy_deletion_alerted,Shadow-copy deletion not alerted,Recovery inhibition precedes or follows encryption.,"Alert on vssadmin, bcdedit and snapshot deletion.",0.0,F,CRITICAL
+high,detection-program-3,canary_files_deployed,No canary files deployed,"Without canaries, detection waits for real damage.",Deploy monitored canary files on shares.,0.0,F,CRITICAL
+high,detection-program-3,ransom_note_drops_detected,Ransom-note drops not detected,Note files in many folders confirm encryption.,Detect ransom-note filenames and content patterns.,0.0,F,CRITICAL
+high,detection-program-3,shadow_copy_deletion_alerted,Shadow-copy deletion not alerted,Recovery inhibition precedes or follows encryption.,"Alert on vssadmin, bcdedit and snapshot deletion.",0.0,F,CRITICAL
+medium,detection-program-1,extension_change_tracking,Extension changes not tracked,New extensions spread before anyone notices.,Track sudden file-extension changes per host.,0.0,F,CRITICAL
+medium,detection-program-1,process_lineage_captured,Encryptor lineage not captured,Unknown parent process slows containment.,Capture process lineage for file-modification alerts.,0.0,F,CRITICAL
+medium,detection-program-2,extension_change_tracking,Extension changes not tracked,New extensions spread before anyone notices.,Track sudden file-extension changes per host.,0.0,F,CRITICAL
+medium,detection-program-2,process_lineage_captured,Encryptor lineage not captured,Unknown parent process slows containment.,Capture process lineage for file-modification alerts.,0.0,F,CRITICAL
+medium,detection-program-3,extension_change_tracking,Extension changes not tracked,New extensions spread before anyone notices.,Track sudden file-extension changes per host.,0.0,F,CRITICAL
+medium,detection-program-3,process_lineage_captured,Encryptor lineage not captured,Unknown parent process slows containment.,Capture process lineage for file-modification alerts.,0.0,F,CRITICAL
+low,detection-program-1,detection_drilled,Encryption detection never drilled,Untested rules fail during the real event.,Drill with safe simulated encryption markers.,0.0,F,CRITICAL
+low,detection-program-2,detection_drilled,Encryption detection never drilled,Untested rules fail during the real event.,Drill with safe simulated encryption markers.,0.0,F,CRITICAL
+low,detection-program-3,detection_drilled,Encryption detection never drilled,Untested rules fail during the real event.,Drill with safe simulated encryption markers.,0.0,F,CRITICAL

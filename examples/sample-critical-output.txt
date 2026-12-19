@@ -1,0 +1,86 @@
+Ransomware Encryption Behavior Detection Auditor
+================================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - detection-program-1: 0.0/100 (critical)
+  - detection-program-2: 0.0/100 (high)
+  - detection-program-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] detection-program-1: Entropy spikes not monitored
+  Encrypted files show sudden high entropy.
+  Fix: Monitor file entropy change on shares.
+[CRITICAL] detection-program-1: Mass file modification not alerted
+  Bulk renames and writes are the clearest encryption signal.
+  Fix: Alert on per-process mass file modification.
+[CRITICAL] detection-program-2: Entropy spikes not monitored
+  Encrypted files show sudden high entropy.
+  Fix: Monitor file entropy change on shares.
+[CRITICAL] detection-program-2: Mass file modification not alerted
+  Bulk renames and writes are the clearest encryption signal.
+  Fix: Alert on per-process mass file modification.
+[CRITICAL] detection-program-3: Entropy spikes not monitored
+  Encrypted files show sudden high entropy.
+  Fix: Monitor file entropy change on shares.
+[CRITICAL] detection-program-3: Mass file modification not alerted
+  Bulk renames and writes are the clearest encryption signal.
+  Fix: Alert on per-process mass file modification.
+[HIGH] detection-program-1: No canary files deployed
+  Without canaries, detection waits for real damage.
+  Fix: Deploy monitored canary files on shares.
+[HIGH] detection-program-1: Ransom-note drops not detected
+  Note files in many folders confirm encryption.
+  Fix: Detect ransom-note filenames and content patterns.
+[HIGH] detection-program-1: Shadow-copy deletion not alerted
+  Recovery inhibition precedes or follows encryption.
+  Fix: Alert on vssadmin, bcdedit and snapshot deletion.
+[HIGH] detection-program-2: No canary files deployed
+  Without canaries, detection waits for real damage.
+  Fix: Deploy monitored canary files on shares.
+[HIGH] detection-program-2: Ransom-note drops not detected
+  Note files in many folders confirm encryption.
+  Fix: Detect ransom-note filenames and content patterns.
+[HIGH] detection-program-2: Shadow-copy deletion not alerted
+  Recovery inhibition precedes or follows encryption.
+  Fix: Alert on vssadmin, bcdedit and snapshot deletion.
+[HIGH] detection-program-3: No canary files deployed
+  Without canaries, detection waits for real damage.
+  Fix: Deploy monitored canary files on shares.
+[HIGH] detection-program-3: Ransom-note drops not detected
+  Note files in many folders confirm encryption.
+  Fix: Detect ransom-note filenames and content patterns.
+[HIGH] detection-program-3: Shadow-copy deletion not alerted
+  Recovery inhibition precedes or follows encryption.
+  Fix: Alert on vssadmin, bcdedit and snapshot deletion.
+[MEDIUM] detection-program-1: Extension changes not tracked
+  New extensions spread before anyone notices.
+  Fix: Track sudden file-extension changes per host.
+[MEDIUM] detection-program-1: Encryptor lineage not captured
+  Unknown parent process slows containment.
+  Fix: Capture process lineage for file-modification alerts.
+[MEDIUM] detection-program-2: Extension changes not tracked
+  New extensions spread before anyone notices.
+  Fix: Track sudden file-extension changes per host.
+[MEDIUM] detection-program-2: Encryptor lineage not captured
+  Unknown parent process slows containment.
+  Fix: Capture process lineage for file-modification alerts.
+[MEDIUM] detection-program-3: Extension changes not tracked
+  New extensions spread before anyone notices.
+  Fix: Track sudden file-extension changes per host.
+[MEDIUM] detection-program-3: Encryptor lineage not captured
+  Unknown parent process slows containment.
+  Fix: Capture process lineage for file-modification alerts.
+[LOW] detection-program-1: Encryption detection never drilled
+  Untested rules fail during the real event.
+  Fix: Drill with safe simulated encryption markers.
+[LOW] detection-program-2: Encryption detection never drilled
+  Untested rules fail during the real event.
+  Fix: Drill with safe simulated encryption markers.
+[LOW] detection-program-3: Encryption detection never drilled
+  Untested rules fail during the real event.
+  Fix: Drill with safe simulated encryption markers.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
